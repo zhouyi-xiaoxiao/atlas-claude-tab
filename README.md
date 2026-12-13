@@ -4,6 +4,8 @@
 
 First published on 10 June 2026 and tested against ChatGPT Atlas 1.2026.126.0 on an Apple Silicon Mac. Later Atlas updates may rename the menu items it drives; see [Caveats](#caveats).
 
+**Status & Compatibility (checked 2026-12-13).** Tested against ChatGPT Atlas 1.2026.126.0 in June 2026 on an Apple Silicon Mac; later Atlas updates may require menu-name adjustments.
+
 A ~170-line Swift background helper (no Dock or menu-bar icon) that captures ⌘T *only while Atlas is frontmost* and routes it to Claude, with three context-aware behaviors:
 
 | You are on… | ⌘T does | Feel |
