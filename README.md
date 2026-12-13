@@ -93,3 +93,23 @@ defaults delete com.openai.atlas NSUserKeyEquivalents   # if you added the remap
 ---
 
 Xiaoxiao Zhouyi · [zhouyixiaoxiao.com](https://zhouyixiaoxiao.com/)
+
+
+## FAQ / Common Questions
+
+### What does ⌘T do in Atlas with this helper?
+
+It switches to an existing Claude tab, duplicates the current Claude tab, or creates a Claude tab when none exists, according to the configured mode.
+
+### Why does the helper use a global hotkey and Accessibility APIs?
+
+Atlas uses a native SwiftUI new-tab page, so browser new-tab overrides do not receive ⌘T. The helper captures the key before Atlas sees it and asks Atlas's own menus and windows to perform the action.
+
+### What must be configured before installation?
+
+Create an Atlas bookmark titled `Claude` pointing to `https://claude.ai/new`, install the helper, grant Accessibility permission, and restart the launch agent.
+
+## Related Projects & Author
+
+- [CatchMouse](https://github.com/zhouyi-xiaoxiao/CatchMouse) is another focused macOS utility.
+- [Author and portfolio](https://zhouyixiaoxiao.com/) · [GitHub](https://github.com/zhouyi-xiaoxiao).

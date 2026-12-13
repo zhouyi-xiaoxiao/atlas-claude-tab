@@ -1,0 +1,34 @@
+# atlas-claude-tab
+
+> A Swift macOS helper that routes Command-T in ChatGPT Atlas to an existing or new Claude tab using Carbon hotkeys and Accessibility APIs.
+
+## Overview
+
+- Repository: https://github.com/zhouyi-xiaoxiao/atlas-claude-tab
+- Author: Zhouyi Xiaoxiao, University of Bristol
+- Portfolio: https://zhouyixiaoxiao.com/
+- License: MIT
+
+## Start here
+
+Read `README.md` for the project scope, installation, usage, and limitations.
+
+## Source and verification
+
+- Source tree: https://github.com/zhouyi-xiaoxiao/atlas-claude-tab/tree/main
+- Issues: https://github.com/zhouyi-xiaoxiao/atlas-claude-tab/issues
+- Citation metadata: `CITATION.cff`
+
+## Questions
+
+The README contains an answer-first FAQ grounded in the repository's source and tests.
+
+## Related
+
+- https://github.com/zhouyi-xiaoxiao/apple-silicon-memory-governor
+- https://github.com/zhouyi-xiaoxiao/apple-silicon-media-arbiter
+- https://github.com/zhouyi-xiaoxiao/CatchMouse
+- https://github.com/zhouyi-xiaoxiao/atlas-claude-tab
+- https://github.com/zhouyi-xiaoxiao/pro-agent-bridge
+- https://github.com/zhouyi-xiaoxiao/codex-skills-public-collection
+- https://github.com/zhouyi-xiaoxiao
